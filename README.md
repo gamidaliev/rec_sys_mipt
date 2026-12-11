@@ -4,6 +4,8 @@
 
 Студент: **Алиев Гамид Мурадович**.
 
+[Домашнее задание 2 — i2i-рекомендации на данных Дзена](hw2/experiments.ipynb) · [Подготовка данных](hw2/DATA.md).
+
 Датасет: **Amazon Product Data (2014), Beauty, 5-core**.
 [Первоисточник и ссылки на данные](https://cseweb.ucsd.edu/~jmcauley/datasets/amazon/links.html).
 
